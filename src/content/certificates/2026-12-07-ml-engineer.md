@@ -9,4 +9,5 @@ skills:
   - "Docker "
   - "CI/CD "
 image: /uploads/ml.jpg
+document: /uploads/ml.jpg
 ---
