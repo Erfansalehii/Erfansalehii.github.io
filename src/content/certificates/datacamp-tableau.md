@@ -6,4 +6,5 @@ skills:
   - Data Visualization
   - Tableau
 image: /uploads/tableau.jpg
+document: /uploads/tableau.jpg
 ---
